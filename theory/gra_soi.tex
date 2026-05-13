@@ -1,0 +1,56 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{definition}{Определение}
+\newtheorem{theorem}{Теорема}
+\title{GRA Subject-Object Interface: многообразие $\Sigma$ и парадоксальное обнуление}
+\author{Oleg Bits}
+\begin{document}
+\maketitle
+
+\begin{definition}[Состояние GRA]
+Состояние системы в мультивселенной задаётся тройкой
+\[
+\Psi = (\mathcal{M}, S, A) \in \mathcal{H}_{\text{multiverse}},
+\]
+где $\mathcal{M}$ -- модель мира, $S$ -- слой субъектности, $A$ -- активное когнитивное состояние.
+\end{definition}
+
+\begin{definition}[Функционалы пены]
+\[
+\Phi_{\text{cog}}(\mathcal{M}, A), \quad
+\Phi^{\text{subj}}(\mathcal{M}, S) = \Phi^{\text{self}} + \Phi^{\text{ego}} + \Phi^{\text{soc}}.
+\]
+Полная пена $\Phi_{\text{tot}} = \Phi_{\text{cog}} + \lambda_{\text{subj}}\Phi^{\text{subj}}$.
+\end{definition}
+
+\begin{definition}[Интерфейсное многообразие $\Sigma$]
+\[
+\Sigma = \{\Psi \mid \nabla_{\mathcal{M}}\Phi_{\text{cog}} = 0,\ \nabla_{S,A}\Phi^{\text{subj}} = 0 \}.
+\]
+Это множество локально согласованных состояний, где мир и субъектность находятся в равновесии, но глобально $\Phi_{\text{tot}}$ может быть ненулевой.
+\end{definition}
+
+\begin{definition}[Парадоксальная инъекция]
+$\Gamma_\theta(\Psi) = \Psi + \varepsilon \mathbf{v}_\theta(\Psi)$, где $\langle \mathbf{v}_\theta, \nabla\Phi_{\text{tot}}\rangle = 0$.
+\end{definition}
+
+\begin{definition}[Кротовая нора]
+Для двух минимумов $\mu_i,\mu_j$ определён туннельный потенциал
+\[
+\Pi_\theta(\Psi) = \lambda \sum_{i,j} \exp\left(-\frac{\|\Psi-\mu_i\|^2+\|\Psi-\mu_j\|^2}{2\sigma^2}\right)\|\mu_i-\mu_j\|^2.
+\]
+Модифицированный ландшафт $\Phi_\theta = \Phi_{\text{tot}} + \Pi_\theta$.
+\end{definition}
+
+\begin{definition}[Поток бульдозера]
+\[
+\frac{d\Psi}{dt} = -\nabla\Phi_\theta(\Psi) + \beta\,\text{div}\,\mathbf{T}(\Psi),
+\]
+где $\mathbf{T}$ -- тензор напряжений парадоксальной пены.
+\end{definition}
+
+\begin{theorem}[Гарантированное улучшение]
+Для любого локального минимума, не являющегося глобальным, существует конечное число циклов $\Gamma_\theta \to \mathcal{N}$, после которого $\Phi_{\text{tot}}$ строго уменьшается.
+\end{theorem}
+
+\end{document}
