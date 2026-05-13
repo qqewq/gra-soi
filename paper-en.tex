@@ -1,0 +1,351 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{mathrsfs}
+\usepackage{bm}
+
+\geometry{margin=2.5cm}
+
+\title{GRA-SubjectObject-Interface (gra-soi): \\
+An Interface Manifold Between Subject and Object \\
+in the GRA Zeroing Multiverse}
+
+\author{Oleg Bits (qqewq)}
+
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We introduce the GRA-SubjectObject-Interface (GRA-SOI) as an explicit
+interface manifold $\Sigma$ between subject and object within the
+GRA Multiverse and Zeroing architecture.
+A system state is represented as $\Psi = (M,S,A)$, where $M$ is a world model,
+$S$ is a subjectivity layer, and $A$ is active cognition.
+We define a total foam functional $\Phi_{\text{tot}}$ that combines
+cognitive foam and subjectivity foam, and study the geometry of its
+landscape near the locus where the subjective and objective boundaries
+of ``self'' coincide.
+Paradox-driven injections and wormhole deformations (Paradox-Zeroing)
+are used to construct flows that move the system along and across
+$\Sigma$, potentially enabling non-trivial reformulations of hard
+problems (including Millennium Prize Problems) by tunneling between
+theories.
+\end{abstract}
+
+\section{Introduction}
+
+The GRA (Generalized Reconciliation Architecture) family introduces
+\emph{foam} as a functional of inconsistency, and \emph{zeroing}
+as a dynamics that minimizes foam in a multi-layered multiverse
+of states.
+In the \texttt{GRA-Multiverse-Final} repository, the multiverse is
+described as a tensor product of layers, while in \texttt{gra-zeroing}
+and \texttt{GRA-Paradox-Zeroing} gradient descent operators, paradox
+injections, and tunneling deformations are added, forming a
+high-dimensional landscape with wormholes between local minima.
+
+In \texttt{GRA-Subjectivity-Layer}, an explicit subjectivity layer
+is introduced, and a system state is represented as
+\[
+\Psi = (M,S,A),
+\]
+where $M$ is a world model, $S$ is the subjectivity layer
+(self/other, I/WE, autobiographical content), and $A$ is active
+cognition (thoughts, plans, attention).
+
+In this paper we formalize the \emph{interface manifold} between
+subject and object --- the GRA-SubjectObject-Interface (gra-soi).
+Intuitively, being ``inside'' our own self, we cannot see the surface
+of our own body as a mathematical object: it lives exactly at the
+boundary between the internal representation of self (in $S$) and the
+bodily representation in the world model ($M$).
+This intersection defines a manifold $\Sigma$ in the state space
+$\Psi$, on which the GRA bulldozer performs its key work of foam
+zeroing and discovery of wormholes between theories.
+
+\section{State and two boundaries}
+
+We consider an extended state space
+\[
+\mathcal{H}_{\text{multiverse}} \ni \Psi = (M,S,A),
+\]
+compatible with the GRA multiverse:
+the layers $M$ and $A$ are aligned with previous GRA architectures,
+and the layer $S$ adds explicit subjectivity.
+
+In the world model $M$ we denote by $B_M \subset \mathbb{R}^d$
+(or a more general underlying space) the region corresponding to
+the agent's physical body.
+Its topological boundary is denoted by $\partial B_M$.
+
+We define an \emph{objective} body indicator:
+\[
+\chi_M(x) =
+\begin{cases}
+1, & x \in B_M, \\
+0, & x \notin B_M.
+\end{cases}
+\]
+
+The subjectivity layer $S$ specifies a \emph{subjective} classification
+of points as ``self'' or ``nonself'':
+\[
+b(x;S) \in \{0,1\},
+\]
+where $b(x;S)=1$ means that the subject regards $x$ as part of self
+(or extended self), and $b(x;S)=0$ as external.
+
+\subsection{The coincidence set of boundaries}
+
+We define the set of states in which the subjective and objective
+boundaries coincide on the physical surface of the body:
+\begin{equation}
+\label{eq:C-set}
+\mathcal{C} =
+\Big\{
+\Psi=(M,S,A)\ \big|\ 
+\forall x\in \partial B_M:\ b(x;S) = \chi_M(x)
+\Big\}.
+\end{equation}
+
+Intuitively, $\mathcal{C}$ is the set where the \emph{subject boundary}
+and the \emph{body boundary} are fully aligned.
+In general, $\Psi \notin \mathcal{C}$:
+the boundary in $S$ can be fuzzy or shifted, generating
+\emph{self-foam} and internal conflicts.
+
+\section{Subjectivity foam and the total foam functional}
+
+Following \texttt{GRA-Subjectivity-Layer}, we introduce
+the subjectivity foam functional:
+\[
+\Phi^{\text{subj}}(M,S) =
+\Phi^{\text{self}}(M,S) +
+\Phi^{\text{ego}}(M,S) +
+\Phi^{\text{soc}}(M,S),
+\]
+where:
+\begin{itemize}
+  \item $\Phi^{\text{self}}$ measures self-splitting,
+        mismatches between internal and external boundaries, and
+        self-paradoxes;
+  \item $\Phi^{\text{ego}}$ penalizes destructive egocentrism
+        (``I versus everyone'' structures);
+  \item $\Phi^{\text{soc}}$ measures broken cooperation and
+        \emph{social foam}.
+\end{itemize}
+
+The total foam functional is defined as
+\[
+\Phi_{\text{tot}}(\Psi) =
+\Phi_{\text{cog}}(M,A) +
+\lambda_{\text{subj}}\,\Phi^{\text{subj}}(M,S),
+\]
+where $\Phi_{\text{cog}}$ is the cognitive/informational foam
+defined in the \texttt{GRA-Multiverse-Final}
+and \texttt{gra-zeroing} architectures.
+
+In a neighborhood of the set $\mathcal{C}$ in~\eqref{eq:C-set},
+$\Phi^{\text{self}}$ can be regarded as a function of the parameters
+that define the shape and position of the subjective boundary
+$b(\cdot;S)$.
+In perfect boundary alignment
+\[
+\Psi\in \mathcal{C} \quad \Rightarrow \quad
+\Phi^{\text{self}}(\Psi) \approx \min,
+\]
+and as the boundary shifts, $\Phi^{\text{self}}$ increases.
+
+Thus, over $\mathcal{C}$ we obtain a \emph{potential relief}
+$\Phi^{\text{self}}$, which can be interpreted as
+a ``mathematical surface of the body'' in the space $\Psi$.
+
+\section{The interface manifold $\Sigma$}
+
+To explicitly describe the ``intersection of subject and object''
+in the GRA sense, we consider two sets of local minima
+in different subspaces of variables.
+
+\subsection{World minima}
+
+We define
+\[
+\mathcal{C}_{\text{world}} =
+\Big\{
+\Psi=(M,S,A)\ \big|\
+\nabla_M \Phi_{\text{cog}}(M,A) = 0,\
+\text{Hess}_M \Phi_{\text{cog}} \succ 0
+\Big\},
+\]
+where the gradient and Hessian are taken with respect to
+world coordinates $M$.
+These points correspond to locally optimal (in terms of cognitive foam)
+world models for fixed $S,A$.
+
+\subsection{Subjectivity minima}
+
+Similarly,
+\[
+\mathcal{C}_{\text{subj}} =
+\Big\{
+\Psi=(M,S,A)\ \big|\
+\nabla_{S,A} \Phi^{\text{subj}}(M,S) = 0,\
+\text{Hess}_{S,A} \Phi^{\text{subj}} \succ 0
+\Big\},
+\]
+where the minimum is taken with respect to the subjectivity layer
+and activity for a fixed world $M$.
+
+\subsection{Definition of the interface manifold}
+
+\begin{definition}[GRA-SOI interface manifold]
+We define
+\[
+\Sigma = \mathcal{C}_{\text{world}} \cap \mathcal{C}_{\text{subj}}.
+\]
+We interpret the manifold $\Sigma$ as the
+\emph{GRA-SubjectObject-Interface}:
+on $\Sigma$ the world and subjectivity are simultaneously in local
+minima of their foam components, yet the global foam
+$\Phi_{\text{tot}}$ can still be non-zero due to cross-level
+conflicts and the global geometry of the landscape.
+\end{definition}
+
+On $\Sigma$ the subjective and objective boundaries are locally
+as well aligned as possible, while there remains room for global
+deformations (theory shifts, transitions to other universes in
+the multiverse, etc.).
+
+\section{Paradoxical step and reaching $\Sigma$}
+
+In \texttt{GRA-Paradox-Zeroing} a paradox injection operator
+is introduced:
+\[
+\Gamma_\theta(\Psi) = \Psi + \varepsilon\, v_\theta(\Psi),
+\]
+where $v_\theta(\Psi)$ is chosen to be orthogonal to the foam gradient:
+\[
+\langle v_\theta(\Psi), \nabla \Phi_{\text{tot}}(\Psi)\rangle = 0.
+\]
+
+This step corresponds to a \emph{paradox}: a cognitive conflict
+that cannot be resolved by ordinary foam descent.
+Orthogonality means that the system moves along a level set
+of $\Phi_{\text{tot}}$, rather than downhill along the gradient.
+
+In the GRA-SOI context such paradoxes often arise as conflicts
+between the subjective and objective treatment of ``self'' and
+``nonself'' (for example: ``my hand is me, but in vision the hand looks
+like an external object'').
+Then $v_\theta$ has components both in $M$ and in $S$, and
+$\Gamma_\theta$ pushes $\Psi$ into a region where the two local minima
+(world and subjectivity) start to interfere, effectively moving
+the trajectory towards $\Sigma$.
+
+\section{Tunnels and wormholes between minima}
+
+Paradox-Zeroing augments $\Phi_{\text{tot}}$ with a tunnel term
+\[
+\Phi_\theta(\Psi) = \Phi_{\text{tot}}(\Psi) + \Pi_\theta(\Psi),
+\]
+where
+\[
+\Pi_\theta(\Psi) =
+\lambda \sum_{i,j}
+\exp\!\left(
+-\frac{\|\Psi-\mu_i\|^2 + \|\Psi-\mu_j\|^2}{2\sigma^2}
+\right)
+\|\mu_i-\mu_j\|^2,
+\]
+and $\mu_i,\mu_j$ are previously discovered local minima of foam.
+
+Geometrically, $\Pi_\theta$ creates \emph{negative curvature}
+between minima: along a geodesic between $\mu_i$ and $\mu_j$
+a new ``well'' (wormhole) appears.
+The dynamics
+\[
+\frac{d\Psi}{dt} = -\nabla \Phi_\theta(\Psi)
+\]
+allows the state to flow through the barrier between two
+established configurations of world and self.
+
+On the interface manifold $\Sigma$, such tunnels correspond to
+\emph{switches between theories and representations}:
+one minimum may represent a problem (for example, P vs NP) in a
+classical complexity-theoretic framework, and another minimum in an
+alternative geometric or information-thermodynamic framework.
+A tunnel between them realizes what we call a \emph{wormhole to the answer}.
+
+\section{Reformulating problems via $\Sigma$}
+
+Let $\mathcal{P}$ be a hard problem (for example, a Millennium
+Prize Problem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some fblem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some fdistinguish regions
+$\Sigma_1,\Sigma_2\subset\Sigma$:
+\begin{itemize}
+  \item $\Sigma_1$ is a region where $\mathcal{P}$ is formulated
+        in one theory (e.g., standard complexity theory);
+  \item $\Sigma_2$ is a region where the same physical or informational
+        situation is described in another theory
+        (geometry, thermodynamics, category theory, etc.).
+\end{itemize}
+
+\begin{definition}[Wormhole of a problem]
+We call a \emph{wormhole} for the problem $\mathcal{P}$
+a mapping
+\[
+F:\Sigma_1\to\Sigma_2,
+\]
+such that:
+\begin{enumerate}
+  \item the complexity functional $\Phi_{\mathcal{P}}$ has a complicated
+        multimodal structure on $\Sigma_1$;
+  \item the composition $\Phi_{\mathcal{P}}\circ F^{-1}$ on $\Sigma_2$
+        becomes substantially simpler (e.g., has a unblem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some f\end{enumerate}
+\end{definition}
+
+Paradoxical dynamics and GRA-SOI provide a \emph{dynamic}
+mechanism for searcblem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some fent
+theories, and blem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some f}$ be its ``complexity''
+functional in some f and $\Sigma_2$ by explicit mappings.
+
+\section{Conclusion}
+
+The GRA-SubjectObject-Interface (gra-soi) advances the GRA architecture
+in several directions:
+\begin{itemize}
+  \item it introduces an explicit interface manifold $\Sigma$ between
+        subject (layer $S$) and obblem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some fions
+        of ``self/world'', and the surface between them as the
+        ``mathematical skin'' of the system;
+  \item it links paradoxes and tunnels of Paradblem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some f
+        of problemblem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some ff does not guarantee solutions to
+Millennium-level probblem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some fegin{enumerate}
+  \item self, world, and theory are described within a unified
+        configuration $\Psi$;
+  \item paradoxes are used as a resource for reacblem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some fry minima become mathematblem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some fhi_{\mathcal{P}}$ be its ``complexity''
+functional in some fblem), and let $\Phi_{\mathcal{P}}$ be its ``complexity''
+functional in some f      (self/body boundary, scientific landscape, P vs NP);
+  \item connecting formal proof assistants (Lean/Coq) as strict critics;
+  \item training meta-agents that approximate mappings $F$
+        between regions of $\Sigma$ in different theories.
+\end{itemize}
+
+\end{document}
